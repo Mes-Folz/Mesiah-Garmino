@@ -9,8 +9,6 @@
 
   [![GitHub](https://img.shields.io/badge/GitHub-Mes--Folz-181717?style=for-the-badge&logo=github)](https://github.com/Mes-Folz)
 
-</div>
-
 ## About Me
 
 I'm a second-year Bachelor of Science in Computer Science student at **West Visayas State University - Main Campus**. I enjoy building web projects, learning new tools, and exploring how software can solve real problems.
@@ -54,3 +52,5 @@ I'm a second-year Bachelor of Science in Computer Science student at **West Visa
 ## Contact Me
 
 [![Facebook](https://img.shields.io/badge/Facebook-0866FF?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/mesiah.garmino)
+
+</div>
